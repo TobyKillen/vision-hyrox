@@ -235,6 +235,10 @@ For official events, rules and community content, follow the official channels:
 
 If you share a training clip made with this project, describe it as an unofficial training aid.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md) and the [security and privacy notes](SECURITY.md).
+
 ## Licence
 
 Released under the [MIT License](LICENSE).
