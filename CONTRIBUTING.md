@@ -25,3 +25,6 @@ Keep changes focused, add tests for altered behaviour, and do not commit workout
 
 Include the operating system, Python version, camera type, command used, expected result, actual result, and relevant log output. Never upload footage of someone without their permission.
 
+## Code of conduct
+
+Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
