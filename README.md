@@ -74,7 +74,7 @@ The target, medicine ball and wall contact are deliberately not evaluated. This 
 - Python 3.10, 3.11 or 3.12
 - A webcam or readable video file
 - A desktop environment capable of displaying an OpenCV window
-- Camera permission for Terminal, Codex, or the application launching Python
+- Camera permission for the terminal or application that launches Python
 
 MediaPipe `0.10.21`, NumPy 1.x and OpenCV below 4.12 are intentionally bounded for compatible wheels and APIs.
 
@@ -83,7 +83,7 @@ MediaPipe `0.10.21`, NumPy 1.x and OpenCV below 4.12 are intentionally bounded f
 Clone and create an isolated environment:
 
 ```bash
-git clone https://github.com/YOUR-ACCOUNT/vision-hyrox.git
+git clone https://github.com/TobyKillen/vision-hyrox.git
 cd vision-hyrox
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -223,7 +223,7 @@ Rep state machine → overlay, sound, MP4 and optional CSV
 - This version does not validate the ball, two-handed release, target height or target contact.
 - It should not be used as the sole source for official judging, medical assessment or injury decisions.
 
-## HYROX community and visibility
+## HYROX links
 
 For official events, rules and community content, follow the official channels:
 
@@ -233,7 +233,7 @@ For official events, rules and community content, follow the official channels:
 - [HYROX official YouTube](https://www.youtube.com/@HYROX_OFFICIAL)
 - [HYROX official website](https://hyrox.com/)
 
-If sharing a training clip produced with this project, clearly describe it as an unofficial training aid and consider relevant discovery tags such as `#HYROX`, `#HYROXUK`, `#HYROXTraining`, `#WallBalls`, `#FitnessRacing`, `#ComputerVision`, `#OpenCV` and `#Python`. Do not imply endorsement or use official branding as the project’s own identity.
+If you share a training clip made with this project, describe it as an unofficial training aid.
 
 ## Licence
 
